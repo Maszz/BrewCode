@@ -1,7 +1,7 @@
 {
   "id": "brew-code-themes",
   "author": "Maszz <mawin38408@gmail.com>",
-  "$schema": "https://zed.dev/schema/themes/v0.1.0.json",
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
   "name": "BrewCode",
   "themes": [
     {
@@ -421,7 +421,25 @@
             "font_style": null,
             "font_weight": null
           }
-        }
+        },
+        "background.appearance": "opaque",
+        "editor.indent_guide": "#363a4f99",
+        "editor.indent_guide_active": "#5b6078",
+        "editor.document_highlight.bracket_background": "#c6a0f617",
+        "pane_group.border": "#363a4f",
+        "panel.indent_guide": "#363a4f99",
+        "panel.indent_guide_active": "#5b6078",
+        "panel.indent_guide_hover": "#c6a0f6",
+        "terminal.ansi.background": "#24273a",
+        "accents": [
+          "#c6a0f6",
+          "#b7bdf8",
+          "#7dc4e4",
+          "#a6da95",
+          "#eed49f",
+          "#f5a97f",
+          "#ed8796"
+        ]
       }
     },
     {
@@ -841,7 +859,25 @@
             "font_style": null,
             "font_weight": null
           }
-        }
+        },
+        "background.appearance": "opaque",
+        "editor.indent_guide": "#41455999",
+        "editor.indent_guide_active": "#626880",
+        "editor.document_highlight.bracket_background": "#ca9ee617",
+        "pane_group.border": "#414559",
+        "panel.indent_guide": "#41455999",
+        "panel.indent_guide_active": "#626880",
+        "panel.indent_guide_hover": "#ca9ee6",
+        "terminal.ansi.background": "#303446",
+        "accents": [
+          "#ca9ee6",
+          "#babbf1",
+          "#85c1dc",
+          "#a6d189",
+          "#e5c890",
+          "#ef9f76",
+          "#e78284"
+        ]
       }
     },
     {
@@ -1261,7 +1297,25 @@
             "font_style": null,
             "font_weight": null
           }
-        }
+        },
+        "background.appearance": "opaque",
+        "editor.indent_guide": "#31324499",
+        "editor.indent_guide_active": "#585b70",
+        "editor.document_highlight.bracket_background": "#cba6f717",
+        "pane_group.border": "#313244",
+        "panel.indent_guide": "#31324499",
+        "panel.indent_guide_active": "#585b70",
+        "panel.indent_guide_hover": "#cba6f7",
+        "terminal.ansi.background": "#1e1e2e",
+        "accents": [
+          "#cba6f7",
+          "#b4befe",
+          "#74c7ec",
+          "#a6e3a1",
+          "#f9e2af",
+          "#fab387",
+          "#f38ba8"
+        ]
       }
     }
   ]
